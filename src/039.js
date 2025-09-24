@@ -19,7 +19,6 @@ export function solve() {
   
   let maxObj = {number: 120, count: 3}
   for (const [number, count] of Object.entries(solutionMap)) {
-    console.log(number, count);
     if (count > maxObj.count) {
       maxObj.number = number;
       maxObj.count = count;
