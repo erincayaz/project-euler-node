@@ -25,5 +25,5 @@ export function solve() {
     }
   }
 
-  return maxObj.number;
+  return parseInt(maxObj.number);
 }

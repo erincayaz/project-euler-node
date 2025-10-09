@@ -3,7 +3,7 @@ import fs from "fs";
 const ADJACENT_STRING_COUNT = 13;
 
 export function solve() {
-  const data = fs.readFileSync("./input/008_number.txt", "utf-8");
+  const data = fs.readFileSync("./input/0008_number.txt", "utf-8");
   
   let largestProduct = 1;
   for (let i = 0; i < 988; i++) {

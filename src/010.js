@@ -1,10 +1,10 @@
-import { isPrime } from "mathjs";
+import { isPrime } from "./utils.js";
 
 const MAX_NUMBER = 2000000;
 
 export function solve() {
-  let sum = 0;
-  for (let i = 1; i < MAX_NUMBER; i++) {
+  let sum = 5;
+  for (let i = 5; i < MAX_NUMBER; i += 2) {
     if (isPrime(i)) {
       sum += i;
     }

@@ -1,20 +1,4 @@
-/*
-2 3 5 6 8 9 digited numbers are not prime because they are divisible by 3
-and because I think that the answer has 7 digit I only take numbers that
-have 7 digits into account
-*/
-
-function isPrime(n) {
-  if (n < 2) return false;
-  if (n === 2 || n === 3) return true;
-  if (n % 2 === 0 || n % 3 === 0) return false;
-
-  const limit = Math.floor(Math.sqrt(n));
-  for (let i = 5; i <= limit; i += 6) {
-    if (n % i === 0 || n % (i + 2) === 0) return false;
-  }
-  return true;
-}
+import { isPrime } from "./utils.js";
 
 function isPandigital(n, digits=7) {
   let seen = 0;

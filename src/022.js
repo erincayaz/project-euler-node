@@ -5,7 +5,7 @@ function nameScore(name) {
 }
 
 export function solve() {
-  const data = fs.readFileSync("./input/022_names.txt", "utf8");
+  const data = fs.readFileSync("./input/0022_names.txt", "utf8");
 
   const names = data.replace(/"/g, "").split(",").sort();
 

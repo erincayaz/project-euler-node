@@ -44,8 +44,11 @@ const expected = {
   36: 872187,
   37: 748317,
   38: 932718654,
-  39: 840
+  39: 840,
+  40: 210,
+  41: 7652413
 };
+
 
 const problemNumber = process.argv[2];
 
@@ -59,12 +62,15 @@ async function runTest(problem) {
 
   try {
     const { solve } = await import(problemUrl);
-    assert.strictEqual(
-      solve(),
-      expected[problem],
-      `Problem ${problem} FAILED`
-    );
-    console.log(`✅ Problem ${problem} PASSED`);
+
+    const start = process.hrtime.bigint(); // high resolution timer
+    const result = solve();
+    const end = process.hrtime.bigint();
+
+    assert.strictEqual(result, expected[problem], `Problem ${problem} FAILED`);
+
+    const ms = Number(end - start) / 1e6; // nanoseconds → ms
+    console.log(`✅ Problem ${problem} PASSED (${ms.toFixed(3)} ms)`);
     passed++;
   } catch (err) {
     console.error(`❌ Problem ${problem} FAILED: ${err.message}`);
