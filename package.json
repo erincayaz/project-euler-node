@@ -1,12 +1,14 @@
 {
   "name": "project-euler",
   "version": "1.0.0",
+  "private": true,
   "type": "module",
-  "scripts": {
-    "solve": "node solve.js",
-    "test": "node test.js"
+  "imports": {
+    "#lib": "./lib/index.js"
   },
-  "dependencies": {
-    "mathjs": "^14.7.0"
+  "scripts": {
+    "solve": "node scripts/solve.js",
+    "new": "node scripts/new.js",
+    "test": "node --test tests/*.test.js"
   }
 }
