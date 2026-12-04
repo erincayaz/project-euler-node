@@ -32,6 +32,10 @@ test("figurate", () => {
   assert.equal(lib.isPentagonal(35), true);
   assert.equal(lib.isPentagonal(36), false);
   assert.equal(lib.isPentagonal(0), false);
+  assert.deepEqual([1, 2, 3, 4, 5].map(lib.hexagonal), [1, 6, 15, 28, 45]);
+  assert.equal(lib.isHexagonal(45), true);
+  assert.equal(lib.isHexagonal(46), false);
+  assert.equal(lib.isHexagonal(0), false);
 });
 
 test("digits", () => {
