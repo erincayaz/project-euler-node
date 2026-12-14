@@ -21,6 +21,10 @@ test("math", () => {
   assert.equal(lib.product([2, 3, 4]), 24);
   assert.equal(lib.gcd(48, 18), 6);
   assert.equal(lib.lcm(4, 6), 12);
+  assert.equal(lib.modPow(4n, 13n, 497n), 445n);
+  assert.equal(lib.modPow(9999999999n, 2n, 10n ** 10n), 1n);
+  assert.equal(lib.modPow(5n, 0n, 7n), 1n);
+  assert.equal(lib.modPow(5n, 0n, 1n), 0n);
   assert.equal(lib.isSquare(0), true);
   assert.equal(lib.isSquare(15), false);
 });
