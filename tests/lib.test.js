@@ -54,6 +54,11 @@ test("digits", () => {
   assert.equal(lib.isPandigital(1023), false);
   assert.equal(lib.isPandigital(1023, { from: 0 }), true);
   assert.equal(lib.isPandigital(2143, { length: 9 }), false);
+  assert.equal(lib.areAnagrams(1487, 4817, 8147), true);
+  assert.equal(lib.areAnagrams(1487, 4817, 8148), false);
+  assert.equal(lib.areAnagrams(112, 121), true);
+  assert.equal(lib.areAnagrams(112, 122), false);
+  assert.equal(lib.areAnagrams(5), true);
 });
 
 test("combinatorics", () => {

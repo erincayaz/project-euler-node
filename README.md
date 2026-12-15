@@ -37,7 +37,7 @@ import { isPrime, readData } from "#lib";
 | `divisors` | `countDivisors`, `sumProperDivisors` |
 | `math` | `sum`, `product`, `gcd`, `lcm`, `modPow`, `isSquare` |
 | `figurate` | `isTriangular`, `pentagonal`, `isPentagonal`, `hexagonal`, `isHexagonal` |
-| `digits` | `digitsOf`, `digitSum`, `isPalindrome`, `isPandigital` |
+| `digits` | `digitsOf`, `digitSum`, `isPalindrome`, `isPandigital`, `areAnagrams` |
 | `combinatorics` | `factorial`, `binomial`, `permutations` |
 | `strings` | `alphabetValue` |
 | `io` | `readData`, `readQuotedList` |
